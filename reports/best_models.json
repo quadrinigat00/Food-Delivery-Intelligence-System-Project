@@ -1,0 +1,48 @@
+{
+    "scikit_learn_version": "1.9.1",
+    "split": "Chronological 80/20 by Order_Timestamp",
+    "model_selection": "Chronological validation split within training data; held-out test data is reserved for final evaluation",
+    "prediction_point": "Dispatch; preparation duration excluded",
+    "excluded_post_delivery_columns": [
+        "Actual_Delivery_Time_Min",
+        "Delivery_Delay_Min",
+        "Delivery_Performance",
+        "Customer_Rating",
+        "Customer_Feedback",
+        "Issue_Category",
+        "Order_Status",
+        "Is_Late",
+        "Is_Severely_Late"
+    ],
+    "excluded_unavailable_at_dispatch": [
+        "Preparation_Time_Min"
+    ],
+    "best_regression_model": "Linear Regression",
+    "best_regression_validation_metrics": {
+        "MAE": 5.9133,
+        "RMSE": 8.5179
+    },
+    "best_regression_metrics": {
+        "Model": "Linear Regression",
+        "Validation_MAE": 5.9133,
+        "Validation_RMSE": 8.5179,
+        "MAE": 5.764,
+        "RMSE": 8.2618,
+        "R2_Score": 0.0495
+    },
+    "best_classification_model": "Random Forest Classifier",
+    "best_classification_validation_metrics": {
+        "F1_Score": 0.609,
+        "ROC_AUC": 0.6338
+    },
+    "best_classification_metrics": {
+        "Model": "Random Forest Classifier",
+        "Validation_F1_Score": 0.609,
+        "Validation_ROC_AUC": 0.6338,
+        "Accuracy": 0.5732,
+        "Precision": 0.6915,
+        "Recall": 0.4829,
+        "F1_Score": 0.5687,
+        "ROC_AUC": 0.6249
+    }
+}

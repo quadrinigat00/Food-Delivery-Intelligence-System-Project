@@ -1,0 +1,196 @@
+Order_ID,Order_Date,Order_Timestamp,City,Zone,Restaurant,Cuisine_Type,Order_Channel,Delivery_Partner,Vehicle_Type,Weather,Day_Type,Delivery_Distance_KM,Preparation_Time_Min,Estimated_Delivery_Time_Min,Actual_Delivery_Time_Min,Delivery_Delay_Min,Delivery_Performance,Order_Status,Customer_Rating,Customer_Feedback,Issue_Category
+FD02000055,2025-11-28,2025-11-28 19:05:00,Bengaluru,Koramangala,Pizza Corner,Italian,Partner App,SwiftDrop,Scooter,Clear,Weekday,3.5,,36.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000120,2025-11-29,2025-11-29 20:18:00,Bengaluru,Whitefield,Pizza Corner,Italian,Mobile App,GoDeliver,Electric Scooter,Rain,Weekend,5.4,,48.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000148,2025-05-17,2025-05-17 22:45:00,Mumbai,Dadar,Burger Barn,Fast Food,Mobile App,ZipEats,Scooter,Rain,Weekend,3.2,,36.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000170,2025-12-10,2025-12-10 17:41:00,Chennai,T Nagar,Wok Express,Asian,Mobile App,QuickWheel,Electric Scooter,Clear,Weekday,9.4,,62.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000190,2025-02-14,2025-02-14 20:50:00,Delhi,South Delhi,Dosa Junction,South Indian,Mobile App,UrbanRider,Scooter,Cloudy,Weekday,2.8,,40.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000199,2025-09-12,2025-09-12 15:29:00,Bengaluru,Indiranagar,Pizza Corner,Italian,Mobile App,ZipEats,Bike,Hot,Weekday,2.8,,31.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000211,2025-09-17,2025-09-17 23:34:00,Hyderabad,Madhapur,Taco Street,Mexican,Mobile App,SwiftDrop,Bike,Clear,Weekday,13.1,,76.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000218,2025-03-17,2025-03-17 23:07:00,Delhi,East Delhi,Taco Street,Mexican,Partner App,QuickWheel,Bike,Rain,Weekday,3.1,,37.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000363,2025-09-26,2025-09-26 11:26:00,Bengaluru,Indiranagar,Burger Barn,Fast Food,Partner App,SwiftDrop,Bike,Cloudy,Weekday,3.9,,43.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000452,2025-08-07,2025-08-07 17:55:00,Bengaluru,Whitefield,Curry Leaf House,Indian,Mobile App,GoDeliver,Electric Scooter,Cloudy,Weekday,3.0,,37.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000453,2025-06-23,2025-06-23 19:53:00,Chennai,OMR,Dosa Junction,South Indian,Mobile App,DashFleet,Bike,Rain,Weekday,6.2,,48.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000486,2025-01-17,2025-01-17 19:52:00,Pune,Kothrud,Wok Express,Asian,Mobile App,DashFleet,Bike,Rain,Weekday,1.9,,31.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000822,2025-11-30,2025-11-30 17:11:00,Mumbai,Dadar,Spice Route Kitchen,Indian,Mobile App,SwiftDrop,Bicycle,Clear,Weekend,6.9,,52.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000855,2025-01-09,2025-01-09 17:48:00,Bengaluru,Indiranagar,Taco Street,Mexican,Mobile App,DashFleet,Bike,Rain,Weekday,3.1,,41.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02000861,2025-09-11,2025-09-11 19:35:00,Mumbai,Dadar,Taco Street,Mexican,Mobile App,UrbanRider,Bike,Clear,Weekday,5.1,,49.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02001065,2025-06-20,2025-06-20 13:40:00,Delhi,West Delhi,Taco Street,Mexican,Mobile App,UrbanRider,Bike,Cloudy,Weekday,10.8,,73.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02001075,2025-05-22,2025-05-22 20:35:00,Chennai,Adyar,Burger Barn,Fast Food,Website,GoDeliver,Scooter,Clear,Weekday,14.5,,77.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02001266,2025-09-30,2025-09-30 14:52:00,Delhi,South Delhi,Burger Barn,Fast Food,Mobile App,QuickWheel,Scooter,Clear,Weekday,10.1,,66.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02001444,2025-05-07,2025-05-07 13:28:00,Pune,Kothrud,Wrap & Roll,Fast Food,Mobile App,GoDeliver,Scooter,Clear,Weekday,3.4,,35.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02001552,2025-12-20,2025-12-20 16:28:00,Pune,Hinjewadi,Pizza Corner,Italian,Website,GoDeliver,Bike,Cloudy,Weekend,8.4,,63.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02001555,2025-10-24,2025-10-24 17:37:00,Hyderabad,Madhapur,Dosa Junction,South Indian,Mobile App,DashFleet,Bike,Heavy Rain,Weekday,2.5,,34.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02001560,2025-10-21,2025-10-21 19:34:00,Mumbai,Borivali,Green Bowl Co,Healthy,Mobile App,QuickWheel,Bike,Clear,Weekday,3.9,,36.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02001668,2025-03-01,2025-03-01 18:34:00,Hyderabad,Madhapur,Spice Route Kitchen,Indian,Mobile App,ZipEats,Electric Scooter,Clear,Weekend,3.8,,38.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02001717,2025-05-19,2025-05-19 12:13:00,Mumbai,Andheri,Dosa Junction,South Indian,Partner App,QuickWheel,Bicycle,Clear,Weekday,10.2,,64.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02001899,2025-01-30,2025-01-30 20:31:00,Hyderabad,Banjara Hills,Curry Leaf House,Indian,Mobile App,ZipEats,Bike,Cloudy,Weekday,14.5,,78.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002018,2025-07-19,2025-07-19 15:34:00,Hyderabad,Kukatpally,Taco Street,Mexican,Mobile App,QuickWheel,Scooter,Rain,Weekend,3.2,,36.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002110,2025-04-28,2025-04-28 22:59:00,Delhi,Central Delhi,Wrap & Roll,Fast Food,Mobile App,UrbanRider,Electric Scooter,Clear,Weekday,4.8,,43.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002155,2025-07-25,2025-07-25 16:42:00,Chennai,T Nagar,Pizza Corner,Italian,Mobile App,SwiftDrop,Bike,Cloudy,Weekday,5.8,,45.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002382,2025-09-15,2025-09-15 21:40:00,Hyderabad,Gachibowli,Wrap & Roll,Fast Food,Mobile App,GoDeliver,Bike,Clear,Weekday,4.8,,42.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002402,2025-01-22,2025-01-22 12:25:00,Delhi,North Delhi,Curry Leaf House,Indian,Mobile App,ZipEats,Bike,Clear,Weekday,2.9,,39.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002457,2025-08-02,2025-08-02 22:01:00,Pune,Hadapsar,Dosa Junction,South Indian,Mobile App,ZipEats,Scooter,Cloudy,Weekend,4.6,,39.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002468,2025-09-06,2025-09-06 18:20:00,Delhi,Central Delhi,Noodle Hub,Asian,Partner App,DashFleet,Scooter,Clear,Weekend,5.3,,46.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002533,2025-08-10,2025-08-10 17:16:00,Delhi,West Delhi,Green Bowl Co,Healthy,Mobile App,GoDeliver,Scooter,Cloudy,Weekend,2.9,,35.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002574,2025-12-30,2025-12-30 20:11:00,Chennai,Anna Nagar,Dosa Junction,South Indian,Mobile App,ZipEats,Bike,Clear,Weekday,4.9,,48.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002694,2025-09-03,2025-09-03 23:47:00,Pune,Hadapsar,Taco Street,Mexican,Mobile App,DashFleet,Bike,Cloudy,Weekday,2.0,,30.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002717,2025-10-23,2025-10-23 23:36:00,Delhi,West Delhi,Pizza Corner,Italian,Mobile App,GoDeliver,Bicycle,Clear,Weekday,4.6,,48.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002736,2025-01-30,2025-01-30 16:15:00,Bengaluru,Whitefield,Green Bowl Co,Healthy,Mobile App,SwiftDrop,Bike,Clear,Weekday,6.9,,53.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02002897,2025-02-07,2025-02-07 20:58:00,Hyderabad,Secunderabad,Wrap & Roll,Fast Food,Partner App,UrbanRider,Bike,Heavy Rain,Weekday,4.2,,43.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02003102,2025-05-07,2025-05-07 19:02:00,Bengaluru,Koramangala,Taco Street,Mexican,Mobile App,QuickWheel,Bike,Clear,Weekday,6.9,,48.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02003241,2025-02-16,2025-02-16 10:27:00,Bengaluru,Koramangala,Taco Street,Mexican,Mobile App,SwiftDrop,Scooter,Cloudy,Weekend,8.2,,52.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02003548,2025-02-06,2025-02-06 18:17:00,Chennai,Adyar,Green Bowl Co,Healthy,Website,UrbanRider,Scooter,Cloudy,Weekday,6.3,,44.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02003729,2025-11-27,2025-11-27 18:12:00,Mumbai,Borivali,Curry Leaf House,Indian,Mobile App,ZipEats,Bike,Clear,Weekday,4.9,,41.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02003769,2025-04-17,2025-04-17 20:04:00,Delhi,Central Delhi,Wok Express,Asian,Website,DashFleet,Bike,Heavy Rain,Weekday,8.6,,56.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02003928,2025-10-30,2025-10-30 18:32:00,Delhi,South Delhi,Wok Express,Asian,Mobile App,GoDeliver,Bike,Cloudy,Weekday,4.0,,42.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004059,2025-03-10,2025-03-10 13:41:00,Mumbai,Bandra,Wok Express,Asian,Partner App,UrbanRider,Bike,Clear,Weekday,7.5,,51.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004157,2025-11-04,2025-11-04 11:57:00,Mumbai,Andheri,Fresh Bites,Healthy,Mobile App,GoDeliver,Electric Scooter,Heavy Rain,Weekday,3.6,,37.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004303,2025-09-03,2025-09-03 20:17:00,Delhi,North Delhi,Spice Route Kitchen,Indian,Website,QuickWheel,Scooter,Heavy Rain,Weekday,2.6,,34.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004326,2025-05-02,2025-05-02 19:03:00,Mumbai,Dadar,Pizza Corner,Italian,Phone,GoDeliver,Scooter,Cloudy,Weekday,4.5,,47.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004344,2025-07-25,2025-07-25 23:18:00,Mumbai,Bandra,Taco Street,Mexican,Mobile App,SwiftDrop,Bike,Clear,Weekday,11.5,,67.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004361,2025-06-22,2025-06-22 14:15:00,Delhi,Central Delhi,Wrap & Roll,Fast Food,Website,DashFleet,Bike,Rain,Weekend,13.4,,78.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004432,2025-12-20,2025-12-20 19:54:00,Bengaluru,Koramangala,Green Bowl Co,Healthy,Mobile App,QuickWheel,Scooter,Clear,Weekend,2.3,,35.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004531,2025-07-24,2025-07-24 18:07:00,Chennai,OMR,Spice Route Kitchen,Indian,Mobile App,QuickWheel,Bike,Rain,Weekday,6.8,,50.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004650,2025-12-13,2025-12-13 18:16:00,Delhi,Central Delhi,Spice Route Kitchen,Indian,Website,UrbanRider,Scooter,Clear,Weekend,2.3,,35.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004671,2025-01-24,2025-01-24 20:52:00,Bengaluru,Electronic City,Noodle Hub,Asian,Mobile App,ZipEats,Bike,Rain,Weekday,5.8,,50.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02004757,2025-07-19,2025-07-19 21:05:00,Bengaluru,Jayanagar,Dosa Junction,South Indian,Mobile App,DashFleet,Bike,Cloudy,Weekend,10.7,,67.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005001,2025-06-18,2025-06-18 10:51:00,Mumbai,Bandra,Wrap & Roll,Fast Food,Mobile App,UrbanRider,Bike,Cloudy,Weekday,4.8,,44.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005099,2025-11-12,2025-11-12 16:51:00,Bengaluru,Indiranagar,Wrap & Roll,Fast Food,Partner App,ZipEats,Bike,Cloudy,Weekday,3.9,,47.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005124,2025-11-30,2025-11-30 22:53:00,Delhi,West Delhi,Taco Street,Mexican,Mobile App,ZipEats,Bike,Clear,Weekend,6.1,,41.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005206,2025-06-11,2025-06-11 20:18:00,Bengaluru,Jayanagar,Noodle Hub,Asian,Mobile App,DashFleet,Scooter,Clear,Weekday,1.9,,27.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005208,2025-03-01,2025-03-01 17:24:00,Hyderabad,Banjara Hills,Noodle Hub,Asian,Website,SwiftDrop,Bicycle,Clear,Weekend,3.2,,34.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005238,2025-12-14,2025-12-14 19:05:00,Delhi,East Delhi,Pasta Avenue,Italian,Website,SwiftDrop,Electric Scooter,Clear,Weekend,1.4,,24.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005395,2025-12-13,2025-12-13 14:35:00,Mumbai,Borivali,Curry Leaf House,Indian,Website,QuickWheel,Electric Scooter,Hot,Weekend,4.2,,38.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005469,2025-12-03,2025-12-03 14:18:00,Mumbai,Borivali,Taco Street,Mexican,Mobile App,UrbanRider,Electric Scooter,Rain,Weekday,3.1,,27.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005587,2025-09-14,2025-09-14 15:47:00,Bengaluru,Jayanagar,Spice Route Kitchen,Indian,Website,SwiftDrop,Bike,Clear,Weekend,7.2,,53.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005711,2025-10-07,2025-10-07 15:05:00,Delhi,North Delhi,Taco Street,Mexican,Website,GoDeliver,Scooter,Heavy Rain,Weekday,2.3,,33.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005767,2025-04-12,2025-04-12 20:09:00,Mumbai,Bandra,Curry Leaf House,Indian,Mobile App,ZipEats,Bike,Clear,Weekend,5.1,,50.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005778,2025-09-19,2025-09-19 19:52:00,Delhi,North Delhi,Wrap & Roll,Fast Food,Partner App,ZipEats,Bike,Clear,Weekday,3.2,,31.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005807,2025-06-22,2025-06-22 22:04:00,Hyderabad,Banjara Hills,Dosa Junction,South Indian,Phone,UrbanRider,Bicycle,Heavy Rain,Weekend,3.6,,43.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005877,2025-05-07,2025-05-07 18:15:00,Delhi,West Delhi,Fresh Bites,Healthy,Mobile App,QuickWheel,Scooter,Cloudy,Weekday,2.7,,41.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02005908,2025-12-04,2025-12-04 16:18:00,Mumbai,Andheri,Green Bowl Co,Healthy,Mobile App,UrbanRider,Scooter,Hot,Weekday,6.5,,55.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006174,2025-10-03,2025-10-03 17:00:00,Delhi,South Delhi,Dosa Junction,South Indian,Mobile App,UrbanRider,Scooter,Rain,Weekday,2.6,,29.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006247,2025-07-06,2025-07-06 14:06:00,Hyderabad,Madhapur,Wrap & Roll,Fast Food,Mobile App,QuickWheel,Bike,Heavy Rain,Weekend,5.0,,48.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006364,2025-04-17,2025-04-17 15:45:00,Delhi,West Delhi,Taco Street,Mexican,Partner App,QuickWheel,Scooter,Rain,Weekday,3.4,,33.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006416,2025-08-02,2025-08-02 18:58:00,Pune,Hinjewadi,Burger Barn,Fast Food,Website,DashFleet,Bike,Clear,Weekend,3.3,,29.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006457,2025-01-31,2025-01-31 15:31:00,Mumbai,Borivali,Wok Express,Asian,Mobile App,DashFleet,Bike,Rain,Weekday,8.1,,56.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006460,2025-02-22,2025-02-22 18:39:00,Mumbai,Dadar,Noodle Hub,Asian,Mobile App,SwiftDrop,Bike,Rain,Weekend,11.7,,71.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006465,2025-02-10,2025-02-10 14:11:00,Hyderabad,Gachibowli,Curry Leaf House,Indian,Partner App,UrbanRider,Scooter,Clear,Weekday,6.6,,54.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006543,2025-05-06,2025-05-06 20:32:00,Pune,Hadapsar,Pasta Avenue,Italian,Partner App,QuickWheel,Bike,Clear,Weekday,5.3,,46.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006786,2025-11-23,2025-11-23 17:53:00,Mumbai,Powai,Noodle Hub,Asian,Mobile App,QuickWheel,Electric Scooter,Clear,Weekend,2.2,,33.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006824,2025-10-04,2025-10-04 17:11:00,Delhi,South Delhi,Pizza Corner,Italian,Mobile App,DashFleet,Scooter,Cloudy,Weekend,2.1,,37.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006886,2025-04-10,2025-04-10 09:15:00,Mumbai,Dadar,Fresh Bites,Healthy,Mobile App,DashFleet,Electric Scooter,Cloudy,Weekday,3.9,,35.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006937,2025-05-25,2025-05-25 21:17:00,Pune,Viman Nagar,Fresh Bites,Healthy,Mobile App,GoDeliver,Scooter,Cloudy,Weekend,4.9,,37.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02006952,2025-09-27,2025-09-27 18:59:00,Bengaluru,Whitefield,Curry Leaf House,Indian,Mobile App,GoDeliver,Bike,Clear,Weekend,4.1,,43.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007009,2025-11-28,2025-11-28 20:40:00,Delhi,East Delhi,Burger Barn,Fast Food,Mobile App,ZipEats,Bike,Hot,Weekday,3.4,,41.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007037,2025-04-14,2025-04-14 18:14:00,Delhi,East Delhi,Wok Express,Asian,Mobile App,GoDeliver,Electric Scooter,Cloudy,Weekday,5.1,,40.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007153,2025-07-29,2025-07-29 15:17:00,Pune,Hinjewadi,Burger Barn,Fast Food,Mobile App,QuickWheel,Electric Scooter,Clear,Weekday,3.3,,38.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007215,2025-05-09,2025-05-09 18:40:00,Pune,Baner,Curry Leaf House,Indian,Website,UrbanRider,Electric Scooter,Clear,Weekday,3.0,,34.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007390,2025-05-20,2025-05-20 12:42:00,Mumbai,Borivali,Wok Express,Asian,Mobile App,UrbanRider,Bike,Clear,Weekday,4.1,,33.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007413,2025-06-05,2025-06-05 11:53:00,Hyderabad,Madhapur,Fresh Bites,Healthy,Mobile App,DashFleet,Bike,Cloudy,Weekday,5.0,,44.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007578,2025-12-10,2025-12-10 15:51:00,Pune,Baner,Pizza Corner,Italian,Mobile App,UrbanRider,Bike,Clear,Weekday,6.4,,53.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007595,2025-07-24,2025-07-24 17:19:00,Hyderabad,Secunderabad,Pizza Corner,Italian,Mobile App,DashFleet,Bike,Clear,Weekday,3.0,,32.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007714,2025-09-23,2025-09-23 17:30:00,Chennai,T Nagar,Fresh Bites,Healthy,Partner App,GoDeliver,Scooter,Rain,Weekday,5.1,,40.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007761,2025-06-20,2025-06-20 16:09:00,Mumbai,Borivali,Pasta Avenue,Italian,Mobile App,SwiftDrop,Bike,Cloudy,Weekday,3.2,,38.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007781,2025-02-17,2025-02-17 16:10:00,Bengaluru,Jayanagar,Noodle Hub,Asian,Mobile App,DashFleet,Bicycle,Rain,Weekday,2.9,,38.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007791,2025-07-28,2025-07-28 23:31:00,Hyderabad,Secunderabad,Burger Barn,Fast Food,Mobile App,UrbanRider,Electric Scooter,Rain,Weekday,12.2,,67.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007855,2025-10-23,2025-10-23 21:50:00,Delhi,Central Delhi,Fresh Bites,Healthy,Mobile App,UrbanRider,Bike,Rain,Weekday,9.6,,59.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007893,2025-12-11,2025-12-11 08:02:00,Mumbai,Borivali,Dosa Junction,South Indian,Mobile App,QuickWheel,Bicycle,Heavy Rain,Weekday,3.7,,33.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02007993,2025-02-12,2025-02-12 18:55:00,Delhi,South Delhi,Wrap & Roll,Fast Food,Mobile App,UrbanRider,Electric Scooter,Cloudy,Weekday,1.5,,35.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02008025,2025-03-14,2025-03-14 17:44:00,Bengaluru,Whitefield,Curry Leaf House,Indian,Mobile App,ZipEats,Scooter,Cloudy,Weekday,8.6,,56.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02008088,2025-09-22,2025-09-22 10:53:00,Pune,Viman Nagar,Wrap & Roll,Fast Food,Mobile App,SwiftDrop,Bike,Clear,Weekday,4.8,,40.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02008100,2025-05-02,2025-05-02 20:42:00,Delhi,East Delhi,Curry Leaf House,Indian,Mobile App,ZipEats,Bike,Rain,Weekday,3.5,,35.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02008162,2025-04-30,2025-04-30 14:40:00,Pune,Hadapsar,Taco Street,Mexican,Mobile App,QuickWheel,Electric Scooter,Clear,Weekday,5.8,,48.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02008239,2025-11-05,2025-11-05 13:44:00,Chennai,OMR,Dosa Junction,South Indian,Website,DashFleet,Scooter,Clear,Weekday,5.6,,48.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02008259,2025-05-21,2025-05-21 11:14:00,Delhi,North Delhi,Green Bowl Co,Healthy,Partner App,UrbanRider,Scooter,Cloudy,Weekday,5.8,,43.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02008473,2025-07-28,2025-07-28 19:48:00,Hyderabad,Kukatpally,Taco Street,Mexican,Website,QuickWheel,Bike,Heavy Rain,Weekday,2.8,,34.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02008599,2025-06-19,2025-06-19 19:59:00,Bengaluru,Jayanagar,Burger Barn,Fast Food,Mobile App,DashFleet,Electric Scooter,Rain,Weekday,3.4,,37.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02008806,2025-12-07,2025-12-07 14:46:00,Pune,Hinjewadi,Wok Express,Asian,Mobile App,GoDeliver,Scooter,Clear,Weekend,6.0,,46.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02008863,2025-03-17,2025-03-17 23:53:00,Delhi,Central Delhi,Taco Street,Mexican,Mobile App,DashFleet,Electric Scooter,Cloudy,Weekday,2.2,,40.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009033,2025-12-21,2025-12-21 17:50:00,Bengaluru,Koramangala,Pasta Avenue,Italian,Phone,SwiftDrop,Scooter,Rain,Weekend,3.0,,38.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009051,2025-07-26,2025-07-26 14:06:00,Chennai,Anna Nagar,Noodle Hub,Asian,Mobile App,DashFleet,Bike,Hot,Weekend,1.4,,29.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009134,2025-05-22,2025-05-22 16:44:00,Pune,Hadapsar,Fresh Bites,Healthy,Partner App,UrbanRider,Bike,Cloudy,Weekday,5.7,,45.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009257,2025-02-16,2025-02-16 16:00:00,Pune,Hinjewadi,Dosa Junction,South Indian,Mobile App,ZipEats,Scooter,Rain,Weekend,5.7,,48.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009403,2025-03-03,2025-03-03 23:06:00,Mumbai,Borivali,Noodle Hub,Asian,Mobile App,SwiftDrop,Bicycle,Clear,Weekday,3.6,,38.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009435,2025-03-07,2025-03-07 15:18:00,Mumbai,Andheri,Fresh Bites,Healthy,Mobile App,UrbanRider,Scooter,Rain,Weekday,6.1,,49.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009565,2025-12-07,2025-12-07 13:03:00,Delhi,East Delhi,Green Bowl Co,Healthy,Mobile App,SwiftDrop,Bike,Clear,Weekend,2.2,,30.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009575,2025-01-01,2025-01-01 19:21:00,Delhi,Central Delhi,Pasta Avenue,Italian,Mobile App,DashFleet,Electric Scooter,Clear,Weekday,2.3,,30.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009677,2025-07-30,2025-07-30 11:38:00,Hyderabad,Secunderabad,Curry Leaf House,Indian,Partner App,DashFleet,Bike,Cloudy,Weekday,7.2,,47.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009702,2025-09-06,2025-09-06 20:48:00,Pune,Hadapsar,Wok Express,Asian,Partner App,QuickWheel,Electric Scooter,Rain,Weekend,3.9,,44.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009705,2025-06-24,2025-06-24 21:33:00,Delhi,Central Delhi,Pasta Avenue,Italian,Mobile App,UrbanRider,Electric Scooter,Clear,Weekday,3.0,,38.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009869,2025-03-06,2025-03-06 18:59:00,Chennai,T Nagar,Taco Street,Mexican,Mobile App,GoDeliver,Bike,Cloudy,Weekday,2.9,,35.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02009998,2025-10-29,2025-10-29 11:30:00,Chennai,Velachery,Noodle Hub,Asian,Website,DashFleet,Bike,Cloudy,Weekday,1.4,,32.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010262,2025-02-26,2025-02-26 19:28:00,Delhi,South Delhi,Noodle Hub,Asian,Mobile App,QuickWheel,Bike,Cloudy,Weekday,3.5,,38.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010310,2025-11-30,2025-11-30 20:19:00,Mumbai,Dadar,Pizza Corner,Italian,Mobile App,QuickWheel,Bike,Clear,Weekend,4.7,,38.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010387,2025-06-29,2025-06-29 18:53:00,Mumbai,Powai,Taco Street,Mexican,Mobile App,GoDeliver,Scooter,Hot,Weekend,4.4,,39.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010398,2025-11-20,2025-11-20 18:11:00,Delhi,West Delhi,Taco Street,Mexican,Partner App,SwiftDrop,Scooter,Rain,Weekday,5.6,,45.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010630,2025-05-04,2025-05-04 08:32:00,Delhi,East Delhi,Wok Express,Asian,Mobile App,SwiftDrop,Scooter,Cloudy,Weekend,4.7,,35.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010707,2025-12-27,2025-12-27 21:39:00,Mumbai,Dadar,Pasta Avenue,Italian,Mobile App,QuickWheel,Bike,Hot,Weekend,5.4,,48.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010719,2025-09-02,2025-09-02 18:11:00,Mumbai,Powai,Green Bowl Co,Healthy,Mobile App,ZipEats,Bike,Hot,Weekday,3.9,,35.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010745,2025-02-06,2025-02-06 22:50:00,Hyderabad,Madhapur,Curry Leaf House,Indian,Mobile App,UrbanRider,Scooter,Clear,Weekday,1.5,,31.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010759,2025-10-31,2025-10-31 13:31:00,Mumbai,Andheri,Fresh Bites,Healthy,Mobile App,ZipEats,Scooter,Clear,Weekday,3.2,,28.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010946,2025-09-17,2025-09-17 19:27:00,Hyderabad,Secunderabad,Dosa Junction,South Indian,Mobile App,UrbanRider,Scooter,Clear,Weekday,5.8,,48.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02010980,2025-03-12,2025-03-12 16:50:00,Hyderabad,Banjara Hills,Spice Route Kitchen,Indian,Partner App,DashFleet,Bike,Clear,Weekday,7.0,,53.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011021,2025-10-08,2025-10-08 15:40:00,Delhi,East Delhi,Taco Street,Mexican,Mobile App,GoDeliver,Bicycle,Rain,Weekday,4.9,,46.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011102,2025-04-06,2025-04-06 16:52:00,Mumbai,Bandra,Pizza Corner,Italian,Mobile App,SwiftDrop,Electric Scooter,Clear,Weekend,4.9,,46.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011232,2025-05-10,2025-05-10 19:02:00,Mumbai,Borivali,Curry Leaf House,Indian,Phone,QuickWheel,Scooter,Hot,Weekend,7.1,,53.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011298,2025-08-03,2025-08-03 13:38:00,Chennai,Adyar,Fresh Bites,Healthy,Mobile App,ZipEats,Bicycle,Clear,Weekend,4.0,,39.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011341,2025-06-05,2025-06-05 20:16:00,Bengaluru,Koramangala,Pizza Corner,Italian,Partner App,QuickWheel,Electric Scooter,Rain,Weekday,7.7,,54.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011369,2025-08-07,2025-08-07 21:38:00,Mumbai,Bandra,Noodle Hub,Asian,Mobile App,SwiftDrop,Scooter,Cloudy,Weekday,4.7,,38.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011707,2025-08-14,2025-08-14 16:19:00,Delhi,Central Delhi,Dosa Junction,South Indian,Website,QuickWheel,Scooter,Clear,Weekday,3.9,,36.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011812,2025-02-26,2025-02-26 15:01:00,Bengaluru,Jayanagar,Dosa Junction,South Indian,Mobile App,GoDeliver,Scooter,Cloudy,Weekday,2.8,,30.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011849,2025-07-05,2025-07-05 17:04:00,Mumbai,Dadar,Dosa Junction,South Indian,Mobile App,GoDeliver,Bike,Clear,Weekend,3.3,,39.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011855,2025-08-15,2025-08-15 20:49:00,Hyderabad,Kukatpally,Fresh Bites,Healthy,Mobile App,DashFleet,Scooter,Clear,Weekday,11.6,,67.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011881,2025-04-18,2025-04-18 17:13:00,Chennai,T Nagar,Burger Barn,Fast Food,Mobile App,UrbanRider,Electric Scooter,Clear,Weekday,9.5,,56.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02011993,2025-10-21,2025-10-21 23:15:00,Mumbai,Powai,Wok Express,Asian,Mobile App,SwiftDrop,Scooter,Hot,Weekday,3.3,,30.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02012165,2025-02-07,2025-02-07 14:05:00,Delhi,North Delhi,Pizza Corner,Italian,Mobile App,GoDeliver,Scooter,Clear,Weekday,7.0,,53.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02012245,2025-10-31,2025-10-31 14:41:00,Chennai,T Nagar,Curry Leaf House,Indian,Mobile App,QuickWheel,Bicycle,Rain,Weekday,4.0,,40.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02012543,2025-04-17,2025-04-17 15:25:00,Bengaluru,Koramangala,Curry Leaf House,Indian,Partner App,GoDeliver,Bike,Rain,Weekday,5.5,,44.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02012748,2025-05-05,2025-05-05 16:51:00,Delhi,Central Delhi,Pizza Corner,Italian,Mobile App,UrbanRider,Scooter,Clear,Weekday,9.9,,68.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02012902,2025-07-17,2025-07-17 23:55:00,Delhi,South Delhi,Pizza Corner,Italian,Partner App,SwiftDrop,Scooter,Heavy Rain,Weekday,17.1,,95.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02012951,2025-08-21,2025-08-21 16:38:00,Hyderabad,Gachibowli,Noodle Hub,Asian,Mobile App,SwiftDrop,Bike,Cloudy,Weekday,3.2,,42.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02012962,2025-02-25,2025-02-25 15:37:00,Hyderabad,Banjara Hills,Noodle Hub,Asian,Mobile App,ZipEats,Bike,Clear,Weekday,3.1,,34.4,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02013264,2025-07-05,2025-07-05 17:34:00,Pune,Baner,Green Bowl Co,Healthy,Mobile App,SwiftDrop,Electric Scooter,Clear,Weekend,7.3,,56.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02013422,2025-07-20,2025-07-20 20:54:00,Hyderabad,Gachibowli,Spice Route Kitchen,Indian,Partner App,DashFleet,Scooter,Rain,Weekend,4.3,,43.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02013487,2025-04-29,2025-04-29 17:32:00,Delhi,West Delhi,Pizza Corner,Italian,Mobile App,ZipEats,Electric Scooter,Clear,Weekday,7.7,,55.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02013592,2025-09-25,2025-09-25 15:06:00,Delhi,West Delhi,Fresh Bites,Healthy,Partner App,GoDeliver,Bike,Clear,Weekday,12.7,,70.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02013605,2025-12-06,2025-12-06 17:18:00,Pune,Viman Nagar,Wok Express,Asian,Mobile App,UrbanRider,Bike,Cloudy,Weekend,4.4,,43.8,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02013969,2025-09-02,2025-09-02 17:48:00,Bengaluru,Electronic City,Dosa Junction,South Indian,Mobile App,QuickWheel,Electric Scooter,Heavy Rain,Weekday,1.6,,31.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02014090,2025-03-06,2025-03-06 19:38:00,Chennai,Velachery,Spice Route Kitchen,Indian,Phone,UrbanRider,Scooter,Clear,Weekday,5.1,,44.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02014181,2025-05-25,2025-05-25 19:01:00,Bengaluru,Koramangala,Fresh Bites,Healthy,Partner App,UrbanRider,Bike,Clear,Weekend,13.9,,82.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02014235,2025-11-27,2025-11-27 13:53:00,Mumbai,Powai,Noodle Hub,Asian,Mobile App,SwiftDrop,Bicycle,Clear,Weekday,3.8,,41.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02014236,2025-01-02,2025-01-02 16:41:00,Chennai,T Nagar,Dosa Junction,South Indian,Mobile App,DashFleet,Scooter,Rain,Weekday,2.1,,34.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02014246,2025-03-27,2025-03-27 16:53:00,Pune,Kothrud,Spice Route Kitchen,Indian,Partner App,QuickWheel,Bike,Clear,Weekday,2.5,,38.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02014277,2025-09-06,2025-09-06 18:54:00,Bengaluru,Indiranagar,Fresh Bites,Healthy,Partner App,DashFleet,Electric Scooter,Clear,Weekend,6.3,,46.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015016,2025-12-14,2025-12-14 20:31:00,Pune,Baner,Burger Barn,Fast Food,Partner App,QuickWheel,Scooter,Cloudy,Weekend,3.7,,35.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015047,2025-05-25,2025-05-25 20:46:00,Pune,Viman Nagar,Wrap & Roll,Fast Food,Website,QuickWheel,Scooter,Rain,Weekend,3.8,,38.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015299,2025-09-21,2025-09-21 22:23:00,Mumbai,Bandra,Fresh Bites,Healthy,Partner App,SwiftDrop,Bike,Clear,Weekend,2.7,,38.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015310,2025-12-03,2025-12-03 12:25:00,Bengaluru,Electronic City,Dosa Junction,South Indian,Mobile App,GoDeliver,Bike,Clear,Weekday,7.3,,49.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015383,2025-09-24,2025-09-24 16:44:00,Delhi,North Delhi,Curry Leaf House,Indian,Partner App,ZipEats,Electric Scooter,Rain,Weekday,5.5,,50.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015418,2025-09-02,2025-09-02 21:38:00,Chennai,T Nagar,Taco Street,Mexican,Mobile App,QuickWheel,Bicycle,Clear,Weekday,2.2,,36.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015427,2025-10-25,2025-10-25 15:09:00,Pune,Hadapsar,Green Bowl Co,Healthy,Partner App,QuickWheel,Bike,Clear,Weekend,6.3,,51.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015482,2025-10-22,2025-10-22 15:43:00,Mumbai,Bandra,Fresh Bites,Healthy,Mobile App,QuickWheel,Bike,Clear,Weekday,2.2,,32.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015527,2025-04-20,2025-04-20 12:00:00,Hyderabad,Kukatpally,Pizza Corner,Italian,Mobile App,UrbanRider,Bicycle,Clear,Weekend,8.2,,50.9,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015738,2025-07-28,2025-07-28 20:52:00,Pune,Hinjewadi,Taco Street,Mexican,Website,SwiftDrop,Electric Scooter,Cloudy,Weekday,4.0,,40.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015839,2025-08-01,2025-08-01 16:24:00,Chennai,Anna Nagar,Spice Route Kitchen,Indian,Partner App,DashFleet,Scooter,Clear,Weekday,11.2,,64.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02015892,2025-07-31,2025-07-31 23:15:00,Mumbai,Bandra,Curry Leaf House,Indian,Mobile App,QuickWheel,Bike,Cloudy,Weekday,4.1,,42.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016031,2025-10-31,2025-10-31 21:56:00,Bengaluru,Whitefield,Wrap & Roll,Fast Food,Mobile App,ZipEats,Bike,Clear,Weekday,2.4,,32.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016045,2025-09-29,2025-09-29 19:50:00,Bengaluru,Indiranagar,Wrap & Roll,Fast Food,Mobile App,DashFleet,Electric Scooter,Rain,Weekday,9.8,,65.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016164,2025-08-22,2025-08-22 14:48:00,Delhi,South Delhi,Curry Leaf House,Indian,Mobile App,UrbanRider,Bike,Clear,Weekday,2.9,,38.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016227,2025-01-01,2025-01-01 20:15:00,Hyderabad,Secunderabad,Green Bowl Co,Healthy,Mobile App,DashFleet,Bike,Rain,Weekday,15.4,,87.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016257,2025-11-09,2025-11-09 13:29:00,Delhi,Central Delhi,Taco Street,Mexican,Mobile App,SwiftDrop,Electric Scooter,Clear,Weekend,5.0,,48.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016386,2025-02-03,2025-02-03 12:23:00,Mumbai,Powai,Taco Street,Mexican,Mobile App,QuickWheel,Scooter,Heavy Rain,Weekday,7.7,,56.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016407,2025-05-03,2025-05-03 18:48:00,Mumbai,Borivali,Wrap & Roll,Fast Food,Mobile App,DashFleet,Electric Scooter,Hot,Weekend,4.1,,47.0,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016593,2025-09-06,2025-09-06 16:51:00,Pune,Kothrud,Wrap & Roll,Fast Food,Mobile App,DashFleet,Electric Scooter,Rain,Weekend,2.2,,34.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016680,2025-03-26,2025-03-26 17:28:00,Bengaluru,Whitefield,Dosa Junction,South Indian,Phone,ZipEats,Bicycle,Cloudy,Weekday,6.8,,56.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016743,2025-01-02,2025-01-02 21:30:00,Delhi,Central Delhi,Spice Route Kitchen,Indian,Mobile App,UrbanRider,Bike,Hot,Weekday,3.5,,38.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016803,2025-12-11,2025-12-11 22:30:00,Bengaluru,Jayanagar,Fresh Bites,Healthy,Mobile App,UrbanRider,Electric Scooter,Cloudy,Weekday,6.4,,52.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02016888,2025-04-12,2025-04-12 19:53:00,Delhi,Central Delhi,Pasta Avenue,Italian,Mobile App,SwiftDrop,Electric Scooter,Clear,Weekend,3.8,,38.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02017048,2025-02-18,2025-02-18 14:08:00,Delhi,Central Delhi,Noodle Hub,Asian,Mobile App,ZipEats,Bike,Rain,Weekday,4.7,,43.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02017321,2025-05-23,2025-05-23 16:27:00,Delhi,Central Delhi,Spice Route Kitchen,Indian,Mobile App,DashFleet,Scooter,Cloudy,Weekday,10.4,,63.6,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02017382,2025-06-16,2025-06-16 22:17:00,Delhi,North Delhi,Fresh Bites,Healthy,Mobile App,QuickWheel,Scooter,Hot,Weekday,8.4,,52.3,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02017445,2025-08-16,2025-08-16 19:45:00,Delhi,North Delhi,Wok Express,Asian,Phone,GoDeliver,Electric Scooter,Cloudy,Weekend,2.2,,33.5,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02017452,2025-01-29,2025-01-29 21:38:00,Delhi,West Delhi,Wrap & Roll,Fast Food,Mobile App,QuickWheel,Bicycle,Clear,Weekday,3.5,,39.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02017499,2025-02-26,2025-02-26 12:29:00,Delhi,South Delhi,Wrap & Roll,Fast Food,Mobile App,ZipEats,Bike,Clear,Weekday,4.8,,40.2,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02017686,2025-07-27,2025-07-27 13:54:00,Mumbai,Dadar,Wrap & Roll,Fast Food,Mobile App,ZipEats,Electric Scooter,Clear,Weekend,8.4,,56.7,,,Not Applicable,Cancelled,,No Rating,Order Cancelled
+FD02017974,2025-02-07,2025-02-07 20:01:00,Mumbai,Powai,Pasta Avenue,Italian,Partner App,GoDeliver,Electric Scooter,Clear,Weekday,2.2,,33.1,,,Not Applicable,Cancelled,,No Rating,Order Cancelled

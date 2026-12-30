@@ -1,0 +1,4 @@
+Model,Validation_MAE,Validation_RMSE,MAE,RMSE,R2_Score
+Linear Regression,5.9133,8.5179,5.764,8.2618,0.0495
+Hist Gradient Boosting,5.9151,8.5026,5.7306,8.2473,0.0528
+Random Forest Regressor,6.0184,8.5751,5.8522,8.3563,0.0276

@@ -1,0 +1,58 @@
+FOOD DELIVERY DATA QUALITY REPORT
+=============================================
+Original rows: 18000
+Original columns: 22
+Duplicate rows: 0
+Delivered orders: 17805
+Cancelled orders: 195
+
+Missing values in delivered dataset:
+Order_ID                         0
+Order_Date                       0
+Order_Timestamp                  0
+City                             0
+Zone                             0
+Restaurant                       0
+Cuisine_Type                     0
+Order_Channel                    0
+Delivery_Partner                 0
+Vehicle_Type                     0
+Weather                          0
+Day_Type                         0
+Delivery_Distance_KM             0
+Preparation_Time_Min             0
+Estimated_Delivery_Time_Min      0
+Actual_Delivery_Time_Min         0
+Delivery_Delay_Min               0
+Delivery_Performance             0
+Order_Status                     0
+Customer_Rating                466
+Customer_Feedback                0
+Issue_Category                   0
+Month                            0
+Order_Hour                       0
+Is_Peak_Hour                     0
+Is_Late                          0
+Is_Severely_Late                 0
+Day_of_Week                      0
+
+Delivery performance distribution:
+Delivery_Performance
+Late               8194
+On Time / Early    7578
+Severely Late      2033
+
+City-wise order counts:
+City
+Delhi        4171
+Mumbai       3474
+Bengaluru    3193
+Pune         2535
+Hyderabad    2494
+Chennai      1938
+
+Average delivery delay:
+2.06
+
+Average customer rating:
+4.07
